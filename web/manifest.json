@@ -1,0 +1,11 @@
+{
+  "name": "AI Food Companion",
+  "short_name": "Food Companion",
+  "start_url": ".",
+  "display": "standalone",
+  "background_color": "#F5F7FB",
+  "theme_color": "#2563EB",
+  "description": "Smart Indian food guidance app for students.",
+  "orientation": "portrait-primary",
+  "prefer_related_applications": false
+}
